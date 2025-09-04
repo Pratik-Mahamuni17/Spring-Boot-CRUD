@@ -51,6 +51,9 @@ public class Vehicle {
 		this.model = model;
 	}
 
+
+
+	
 	@Override
 	public String toString() {
 		return "Vehicle [id=" + id + ", name=" + name + ", model=" + model + "]";
